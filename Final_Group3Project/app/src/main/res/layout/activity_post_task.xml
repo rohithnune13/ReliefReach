@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_16"
+    android:background="@color/app_white">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500"
+        android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+        android:fitsSystemWindows="true"
+        app:title="@string/post_help_request"
+        app:titleTextColor="@color/app_white"
+        app:navigationIcon="@drawable/abc_ic_ab_back_material" />
+
+    <!-- Form Content in LinearLayout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="@dimen/spacing_12"
+        android:padding="@dimen/spacing_16">
+
+    <!-- Category Spinner -->
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_16"
+        android:entries="@array/task_categories"/>
+
+    <!-- Description Input -->
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/enter_task_details"
+        android:minLines="3"
+        android:layout_marginBottom="@dimen/spacing_16" />
+
+    <!-- Location Display -->
+    <TextView
+        android:id="@+id/tvLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/fetching_location"
+        android:textColor="@color/neutral_666"
+        android:layout_marginBottom="@dimen/spacing_16" />
+
+    <!-- Address Input (Optional; overrides GPS when provided) -->
+    <EditText
+        android:id="@+id/etAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/address_optional"
+        android:inputType="textPostalAddress"
+        android:layout_marginBottom="@dimen/spacing_16" />
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/submit_request"
+        android:textSize="@dimen/text_medium"
+        android:textAllCaps="false" />
+</LinearLayout>
+
+    </LinearLayout>

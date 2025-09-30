@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Match phone theme colors -->
+    <color name="wear_bg">#FFFFFFFF</color>
+    <color name="wear_text_primary">#212121</color>
+    <color name="wear_text_secondary">#6D6D6D</color>
+    <color name="wear_primary">#FF6200EE</color> <!-- purple_500 -->
+    <color name="wear_primary_dark">#FF3700B3</color> <!-- purple_700 -->
+    <color name="wear_accent">#FF03DAC5</color> <!-- teal_200 -->
+    <color name="wear_accept">#2E7D32</color>
+    <color name="wear_reject">#C62828</color>
+    <color name="wear_chip_bg">#F2F2F2</color>
+    <color name="start_navi">#265D29</color>
+</resources>
+
+

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:padding="@dimen/spacing_16"
+    android:background="@color/app_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/purple_500"
+            android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+            android:fitsSystemWindows="true"
+            app:title="@string/category"
+            app:titleTextColor="@color/app_white"
+            app:navigationIcon="@drawable/abc_ic_ab_back_material" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_12"
+        app:cardCornerRadius="@dimen/corner_16"
+        app:cardUseCompatPadding="true"
+        app:strokeColor="@color/purple_200"
+        app:strokeWidth="@dimen/stroke_1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_16">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/image_24"
+                    android:layout_height="@dimen/image_24"
+                    android:src="@android:drawable/ic_menu_info_details"
+                    android:tint="@color/purple_700" />
+
+                <TextView
+                    android:id="@+id/tvCategory"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/spacing_8"
+                    android:text="@string/category"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/text_medium"
+                    android:textColor="@color/neutral_222" />
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/spacing_10"
+                    android:paddingRight="@dimen/spacing_10"
+                    android:paddingTop="@dimen/spacing_4"
+                    android:paddingBottom="@dimen/spacing_4"
+                    android:text="@string/status"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/text_xsmall"
+                    android:textColor="@color/purple_700"
+                    android:background="@color/surface_info_bg"
+                    android:layout_marginStart="@dimen/spacing_8" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/description"
+                android:textSize="@dimen/text_small"
+                android:textColor="@color/neutral_555"
+                android:layout_marginTop="@dimen/spacing_8"
+                android:layout_marginBottom="@dimen/spacing_8" />
+
+            <TextView
+                android:id="@+id/tvLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/lat_lng"
+                android:textSize="@dimen/text_caption"
+                android:textColor="@color/neutral_777"
+                android:layout_marginBottom="@dimen/spacing_16" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAccept"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/accept_task"
+                android:textAllCaps="false"
+                app:icon="@android:drawable/ic_menu_agenda"
+                app:iconPadding="@dimen/icon_padding_12"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="@dimen/spacing_10"
+                android:backgroundTint="@color/purple_500"
+                 android:textColor="@color/app_white" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnComplete"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mark_completed"
+                android:textAllCaps="false"
+                app:icon="@android:drawable/ic_menu_set_as"
+                app:iconPadding="@dimen/icon_padding_12"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="@dimen/spacing_10"
+                android:backgroundTint="@color/purple_500"
+                 android:textColor="@color/app_white" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNavigate"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/navigate_with_google_maps"
+                android:textAllCaps="false"
+                app:icon="@android:drawable/ic_menu_directions"
+                app:iconPadding="@dimen/icon_padding_12"
+                app:iconGravity="textStart"
+                android:backgroundTint="@color/teal_700"
+                android:textColor="@color/app_white" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

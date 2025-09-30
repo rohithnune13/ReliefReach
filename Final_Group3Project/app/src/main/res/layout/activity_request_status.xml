@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:padding="@dimen/spacing_16"
+    android:background="@color/app_white">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_alignParentTop="true"
+        android:background="@color/purple_500"
+        android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+        android:fitsSystemWindows="true"
+        app:title="@string/requests"
+        app:titleTextColor="@color/app_white"
+        app:navigationIcon="@drawable/abc_ic_ab_back_material" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupFilterRequester"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toolbar"
+        android:layout_marginTop="@dimen/spacing_8"
+        android:layout_marginBottom="@dimen/spacing_8"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipAllRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="@string/all" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipPendingRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/pending" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipAcceptedRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/accepted" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipStartedRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/started" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipRejectedRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rejected" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipCompletedRequester"
+            style="@style/Widget.MaterialComponents.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/completed" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/chipGroupFilterRequester"
+        android:layout_above="@+id/btnPostNewRequest"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/spacing_80" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPostNewRequest"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/spacing_16"
+        android:layout_marginEnd="@dimen/spacing_16"
+        android:text="@string/post_new_request"
+        android:textSize="@dimen/text_medium"
+        android:textAllCaps="false"
+        android:layout_marginBottom="@dimen/spacing_16"
+        android:backgroundTint="@color/purple_500"
+        android:textColor="@color/app_white"
+        android:insetTop="@dimen/padding_0"
+        android:insetBottom="@dimen/padding_0"
+        app:cornerRadius="@dimen/corner_16" />
+</RelativeLayout>

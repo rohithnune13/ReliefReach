@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="wear_padding">12dp</dimen>
+    <dimen name="wear_title_text_size">16sp</dimen>
+    <dimen name="wear_body_text_size">13sp</dimen>
+    <dimen name="wear_chip_height">48dp</dimen>
+    <dimen name="wear_chip_margin">8dp</dimen>
+    <dimen name="corner_12">12dp</dimen>
+    <dimen name="corner_16">16dp</dimen>
+</resources>
+
+

@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">ReliefReach</string>
+    <string name="welcome_to_relief_reach">Welcome to Relief Reach!</string>
+    <string name="use_as_help_seeker">Use as Help Seeker</string>
+    <string name="use_as_volunteer">Use as Volunteer</string>
+    <string name="_5_km">5 km</string>
+    <string name="reset_filters">Reset Filters</string>
+    <string name="enter_task_details">Enter task details</string>
+    <string name="fetching_location">Fetching location…</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="category">Category</string>
+    <string name="description">Description</string>
+    <string name="lat_lng">Lat: , Lng:</string>
+    <string name="status">Status</string>
+    <string name="accept_task">Accept Task</string>
+    <string name="mark_completed">Mark Completed</string>
+    <string name="navigate_with_google_maps">Navigate with Google Maps</string>
+    <string name="post_new_request">Post New Request</string>
+    <string name="view_help_requests_on_map">View Help Requests on Map</string>
+    <string name="post_help_request">Post Help Request</string>
+    <string name="task_details">Task Details</string>
+    <string name="requests_on_map">Requests on Map</string>
+    <string name="requests">Requests</string>
+    <string name="volunteer_tasks">Volunteer Tasks</string>
+    <string name="address_optional">Address (optional)</string>
+    <string name="app_title">ReliefReach</string>
+    <string name="all">All</string>
+    <string name="pending">Pending</string>
+    <string name="accepted">Accepted</string>
+    <string name="started">Started</string>
+    <string name="rejected">Rejected</string>
+    <string name="completed">Completed</string>
+    <string name="delete">Delete</string>
+    <string name="unknown">Unknown</string>
+    <string name="toast_address_not_found">Address not found</string>
+    <string name="toast_failed_geocode">Failed to geocode address</string>
+    <string name="toast_request_submitted">Request submitted</string>
+    <string name="toast_task_not_found">Task not found</string>
+    <string name="toast_task_marked_as">Task marked as %1$s</string>
+    <string name="toast_deleted">Deleted</string>
+    <string name="status_prefix">Status: </string>
+    <string name="lat_lng_format">Lat: %1$.5f, Lng: %2$.5f</string>
+    <string name="address_with_lat_lng">Address: %1$s (%2$.5f, %3$.5f)</string>
+    <string name="km_suffix"> km</string>
+    <string name="error_description_required">Description required</string>
+    <string name="toast_google_maps_not_installed">Google Maps is not installed</string>
+    <string name="menu_info">Info</string>
+    <string name="google_maps_key">AIzaSyDEXL4Gh1fDHDLGxe0QjRzHZRbqSTqeH3w</string>
+    <!-- Add task categories array -->
+    <string-array name="task_categories">
+        <item>Food</item>
+        <item>Clothes</item>
+        <item>Supplies</item>
+        <item>Check-in</item>
+        <item>Shelter</item>
+    </string-array>
+
+    <string-array name="task_categories_filter">
+        <item>All</item>
+        <item>Food</item>
+        <item>Clothes</item>
+        <item>Supplies</item>
+        <item>Check-in</item>
+    </string-array>
+</resources>

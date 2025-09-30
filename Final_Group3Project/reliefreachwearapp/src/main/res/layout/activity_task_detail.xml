@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.wear.widget.BoxInsetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="4dp"
+    android:background="@color/wear_bg"
+    >
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+            android:gravity="center_horizontal"
+        android:padding="@dimen/wear_padding"
+            android:background="@color/wear_bg">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="@dimen/wear_body_text_size"
+            android:gravity="center"
+            android:maxLines="2"
+            android:textColor="@color/wear_primary_dark" />
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:maxLines="4"
+            android:textSize="12sp"
+            android:textColor="@color/wear_text_secondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAccept"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="@string/accept"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                android:backgroundTint="@color/wear_accept"
+                app:cornerRadius="@dimen/corner_16"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:textColor="@android:color/white" />
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReject"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="@string/reject"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                app:iconGravity="textStart"
+                android:backgroundTint="@color/wear_reject"
+                app:cornerRadius="@dimen/corner_16"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStartNavigation"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="@string/start_navigation"
+                android:visibility="gone"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                app:icon="@android:drawable/ic_menu_directions"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                android:backgroundTint="@color/start_navi"
+                app:cornerRadius="@dimen/corner_16"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.wear.widget.BoxInsetLayout>
+
+

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ReliefReachWearApp</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="new_help_request">New Help Request</string>
+    <string name="sos_toast">Emergency services have been notified</string>
+    <string name="tasks_title">Tasks</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="list_tasks">View tasks</string>
+    <string name="sos_long_press">SOS</string>
+    <string name="calculating_route">Calculating route...</string>
+    <string name="eta_prefix">ETA </string>
+    <string name="eta_dash">ETA --</string>
+    <string name="complete_hint_arrival">Task In Progress</string>
+    <string name="you_have_arrived">You have arrived</string>
+    <string name="proceed_to_destination">Proceed to destination</string>
+    <string name="complete">Complete</string>
+    <string name="completed">Task completed</string>
+    <string name="reliefreach">Relief Reach</string>
+    <string name="start_navigation">Start Navigation</string>
+</resources>
